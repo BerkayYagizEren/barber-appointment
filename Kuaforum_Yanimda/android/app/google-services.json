@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211891544710",
+    "project_id": "kuaforum-yanimda-cdbe9",
+    "storage_bucket": "kuaforum-yanimda-cdbe9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211891544710:android:87d8d6e1b70a7801032707",
+        "android_client_info": {
+          "package_name": "com.example.kuaforum_yanimda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQDGYqxXW5X7Vb3q-4voddZxB_ZRWgHNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
